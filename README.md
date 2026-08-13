@@ -17,9 +17,6 @@ The live application is available at:
 
 - <https://shiny.statistik.tu-dortmund.de/app/swans>
 
-The public code repository is intended for release as:
-
-- <https://github.com/YassineTalleb/SWaNs>
 
 ## Core functionality
 
