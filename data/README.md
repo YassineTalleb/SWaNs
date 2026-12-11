@@ -15,7 +15,7 @@ The adjacency convention is:
 - column = flow target
 - a value of `1` means wastewater flows from the row node to the column node
 
-## Synthetic benchmark inputs
+## Synthetic data
 
 The files in [data/synthetic/](synthetic) are synthetic benchmark inputs for demonstration, testing, and reproducibility.
 
@@ -27,7 +27,7 @@ The files in [data/synthetic/](synthetic) are synthetic benchmark inputs for dem
 
 These files are synthetic and do not describe operational real-world sewer infrastructure.
 
-## Empirical benchmark inputs
+## Empirical data
 
 The empirical benchmark uses directed adjacency matrices and residential-population weights for three urban sewer networks. Emschergenossenschaft supplied the original data. The anonymized inputs will be made available in this directory.
 
